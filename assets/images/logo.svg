@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#logoGradient)" opacity="0.1"/>
+  
+  <!-- Film strip border -->
+  <rect x="140" y="180" width="232" height="152" rx="12" fill="none" stroke="url(#logoGradient)" stroke-width="6"/>
+  
+  <!-- Film strip holes -->
+  <circle cx="156" cy="196" r="6" fill="url(#logoGradient)"/>
+  <circle cx="356" cy="196" r="6" fill="url(#logoGradient)"/>
+  <circle cx="156" cy="316" r="6" fill="url(#logoGradient)"/>
+  <circle cx="356" cy="316" r="6" fill="url(#logoGradient)"/>
+  
+  <!-- Play button in center -->
+  <circle cx="256" cy="256" r="50" fill="url(#logoGradient)"/>
+  <polygon points="246,236 246,276 281,256" fill="#0a0a0f"/>
+  
+  <!-- Film frames -->
+  <line x1="200" y1="180" x2="200" y2="332" stroke="url(#logoGradient)" stroke-width="3" opacity="0.6"/>
+  <line x1="256" y1="180" x2="256" y2="332" stroke="url(#logoGradient)" stroke-width="3" opacity="0.6"/>
+  <line x1="312" y1="180" x2="312" y2="332" stroke="url(#logoGradient)" stroke-width="3" opacity="0.6"/>
+  
+  <!-- Top decorative elements -->
+  <circle cx="256" cy="120" r="8" fill="url(#logoGradient)" opacity="0.8"/>
+  <circle cx="230" cy="140" r="5" fill="url(#logoGradient)" opacity="0.6"/>
+  <circle cx="282" cy="140" r="5" fill="url(#logoGradient)" opacity="0.6"/>
+  
+  <!-- Bottom decorative elements -->
+  <circle cx="256" cy="392" r="8" fill="url(#logoGradient)" opacity="0.8"/>
+  <circle cx="230" cy="372" r="5" fill="url(#logoGradient)" opacity="0.6"/>
+  <circle cx="282" cy="372" r="5" fill="url(#logoGradient)" opacity="0.6"/>
+</svg>

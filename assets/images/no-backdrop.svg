@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="backdropGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0f0f17;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0a0f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#backdropGrad)"/>
+  <g opacity="0.2">
+    <rect x="480" y="260" width="320" height="200" rx="12" fill="none" stroke="#00d4ff" stroke-width="3"/>
+    <circle cx="640" cy="360" r="50" fill="#00d4ff" opacity="0.5"/>
+    <path d="M 620 340 L 620 380 L 665 360 Z" fill="#0f0f17"/>
+  </g>
+</svg>
